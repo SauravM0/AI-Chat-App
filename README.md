@@ -94,7 +94,7 @@ Access the application at `http://localhost:5173`.
 | Frontend | `npm run lint` | Runs ESLint for code quality                     |
 
 ## ⏱️ Time Spent
-[Time Spent]
+[3:38 PM 28/11/2025]
 
 ## 🎥 Demo Video
-[Link to Demo Video]
+[https://drive.google.com/file/d/1BPvD7FtZ7_g6i7HssjRVcE_8H4i_e6py/view?usp=sharing]
